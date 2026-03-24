@@ -1,0 +1,349 @@
+.dashboard {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header-title h1 {
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.header-title p {
+    color: #666;
+    font-size: 14px;
+}
+
+.header-actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* Botones del header */
+.btn-graficas {
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #17a2b8 0%, #138496 100%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: opacity 0.3s;
+}
+
+.btn-usuarios {
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #17a2b8 0%, #138496 100%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-graficas:hover {
+    opacity: 0.9;
+}
+
+.btn-asignar {
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #28a745 0%, #218838 100%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: opacity 0.3s;
+}
+
+.btn-asignar:hover {
+    opacity: 0.9;
+}
+
+.btn-logout {
+    padding: 10px 20px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-logout:hover {
+    background-color: #c82333;
+}
+
+/* Selector de fecha */
+.fecha-selector {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.fecha-selector label {
+    margin-right: 10px;
+    color: #333;
+    font-weight: 500;
+}
+
+.fecha-selector input {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Secciones generales */
+.section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.section h2 {
+    color: #333;
+    font-size: 20px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #667eea;
+}
+
+/* Tabla de desempeño */
+.tabla-container {
+    overflow-x: auto;
+}
+
+.tabla-desempeno {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.tabla-desempeno th,
+.tabla-desempeno td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.tabla-desempeno th {
+    background-color: #667eea;
+    color: white;
+    font-weight: 600;
+}
+
+.tabla-desempeno tbody tr:hover {
+    background-color: #f5f5f5;
+}
+
+.total-fila {
+    background-color: #e3f2fd;
+    font-weight: 600;
+}
+
+/* Gráficas */
+.graficas-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.btn-labores {
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #6610f2 0%, #520dc2 100%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.grafica-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.grafica-card h3 {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* Rutas activas */
+.rutas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.ruta-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.ruta-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.ruta-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #ddd;
+}
+
+.labor-id {
+    font-weight: 600;
+    color: #333;
+}
+
+.estado {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.estado.pendiente {
+    background-color: #ffc107;
+    color: #856404;
+}
+
+.estado.en_curso {
+    background-color: #28a745;
+    color: white;
+}
+
+.ruta-body {
+    padding: 15px;
+}
+
+.ruta-body p {
+    margin: 8px 0;
+    color: #666;
+}
+
+.progreso {
+    margin-top: 10px;
+    position: relative;
+    height: 20px;
+    background-color: #e9ecef;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.barra-progreso {
+    height: 100%;
+    background-color: #28a745;
+    transition: width 0.3s;
+}
+
+.progreso span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #000;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Alertas */
+.alertas-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.alerta-item {
+    padding: 15px;
+    border-left: 4px solid;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+}
+
+.alerta-item.reaprovisionamiento {
+    border-left-color: #dc3545;
+}
+
+.alerta-item.mensaje {
+    border-left-color: #17a2b8;
+}
+
+.alerta-item.alerta_stock {
+    border-left-color: #ffc107;
+}
+
+.alerta-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.alerta-tipo {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #666;
+}
+
+.alerta-fecha {
+    font-size: 12px;
+    color: #999;
+}
+
+.alerta-titulo {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.alerta-descripcion {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Mensajes de no datos */
+.no-data {
+    text-align: center;
+    color: #999;
+    padding: 20px;
+}
+
+/* Loading */
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 18px;
+    color: #666;
+}

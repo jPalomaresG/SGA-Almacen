@@ -1,0 +1,245 @@
+.labores-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.labores-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.labores-header h1 {
+    color: #333;
+    font-size: 24px;
+}
+
+.filtros select {
+    padding: 8px 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.labores-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+}
+
+.labor-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+    border-left: 4px solid;
+}
+
+.labor-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.labor-card.pendiente {
+    border-left-color: #ffc107;
+}
+
+.labor-card.completada {
+    border-left-color: #28a745;
+    opacity: 0.8;
+}
+
+.labor-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.labor-header h3 {
+    color: #333;
+    font-size: 18px;
+}
+
+.badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.badge.pendiente {
+    background-color: #ffc107;
+    color: #856404;
+}
+
+.badge.en-curso {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.badge.completada {
+    background-color: #28a745;
+    color: white;
+}
+
+.labor-info {
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.labor-info p {
+    margin: 5px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.labor-productos h4 {
+    color: #333;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.labor-productos ul {
+    list-style: none;
+    padding: 0;
+}
+
+.labor-productos li {
+    padding: 4px 0;
+    color: #666;
+    font-size: 13px;
+    border-bottom: 1px dashed #eee;
+}
+
+.labor-asignacion {
+    margin: 15px 0;
+    padding: 10px;
+    background-color: #e8f4f8;
+    border-radius: 5px;
+}
+
+.labor-asignacion h4 {
+    color: #333;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.labor-asignacion p {
+    margin: 4px 0;
+    font-size: 13px;
+    color: #555;
+}
+
+.labor-actions {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.btn-asignar {
+    padding: 8px 16px;
+    background: linear-gradient(135deg, #28a745 0%, #218838 100%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    flex: 1;
+}
+
+.btn-completar {
+    padding: 8px 16px;
+    background: linear-gradient(135deg, #17a2b8 0%, #138496 100%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    flex: 1;
+}
+
+/* Modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    width: 90%;
+    max-width: 400px;
+}
+
+.modal-content h3 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.modal-body {
+    margin-bottom: 20px;
+}
+
+.modal-body p {
+    margin-bottom: 15px;
+    color: #666;
+}
+
+.operario-select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.btn-cancelar {
+    padding: 8px 16px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-guardar {
+    padding: 8px 16px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.no-data {
+    text-align: center;
+    color: #999;
+    padding: 40px;
+    font-size: 16px;
+}
